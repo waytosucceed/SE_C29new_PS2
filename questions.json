@@ -1,0 +1,215 @@
+{
+  "heading": "SE6Perimeter Brain Teasers",
+  "topics": [
+    {
+      "heading": "Perimeter Brain Teasers",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A hexagonal tile has each side 25 cm. A thin black border is to be painted around the tile. How long will the border be in metres?"],
+    "options": [
+      { "text": "1.2 m" },
+      { "text": "1.3 m" },
+      { "text": "1.4 m" },
+      { "text": "1.5 m" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["A park is triangular in shape with sides 40 m, 50 m, and 60 m. A boy walks around it once. How much distance does he walk?"],
+    "options": [
+      { "text": "140 m" },
+      { "text": "150 m" },
+      { "text": "160 m" },
+      { "text": "170 m" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["A triangular cloth piece has sides 75 cm, 100 cm, and 125 cm. A lace is to be stitched all around. What is the length of lace needed in metres?"],
+    "options": [
+      { "text": "2.5 m" },
+      { "text": "3.0 m" },
+      { "text": "3.5 m" },
+      { "text": "3.7 m" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["A farmer wants to fence a triangular field with sides measuring 40 m, 50 m, and 60 m. What is the total cost of fencing at $25 per meter?"],
+    "options": [
+      { "text": "$3750" },
+      { "text": "$3570" },
+      { "text": "$2750" },
+      { "text": "$3000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["A rectangular ground has a fence of 100 m and also a gate of 20 m. If the width of the ground is 30 m, what is its length?"],
+    "options": [
+      { "text": "20 m" },
+      { "text": "25 m" },
+      { "text": "30 m" },
+      { "text": "40 m" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Emma has 8 square tiles, each with a side length of 10 cm. She arranges them edge-to-edge to form one connected shape so that the perimeter is as large as possible. What is the maximum perimeter?"],
+    "options": [
+      { "text": "160 cm" },
+      { "text": "180 cm" },
+      { "text": "200 cm" },
+      { "text": "220 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["All the angles in the figure are right angles. Work out the measure of its boundary."],
+    "options": [
+      { "text": "0.72 m" },
+      { "text": "7.20 m" },
+      { "text": "72.00 m" },
+      { "text": "0.72 m" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["All the angles in the figure are right angles. Work out the measure of its boundary."],
+    "options": [
+      { "text": "22 cm" },
+      { "text": "44 cm" },
+      { "text": "56 cm" },
+      { "text": "61 cm" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["All the angles in the figure are right angles. Work out the measure of its boundary."],
+    "options": [
+      { "text": "72 cm" },
+      { "text": "82 cm" },
+      { "text": "96 cm" },
+      { "text": "100 cm" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["A rectangular garden is 25 m long and 15 m wide. Lights are to be placed all around the boundary every 10 m. If each lamp costs $40, what will be the total cost?"],
+    "options": [
+      { "text": "$320" },
+      { "text": "$360" },
+      { "text": "$420" },
+      { "text": "$440" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["A rectangular garden is 28 m long and 12 m wide. Lights are to be placed all around the boundary every 5 m. If each lamp costs $15. What will be the total cost?"],
+    "options": [
+      { "text": "$180" },
+      { "text": "$200" },
+      { "text": "$220" },
+      { "text": "$240" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["In a rectangle, the ratio of length to width is 4:1. If the perimeter is 100 cm, what is the length?"],
+    "options": [
+      { "text": "25 cm" },
+      { "text": "30 cm" },
+      { "text": "35 cm" },
+      { "text": "40 cm" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["In a rectangle, the ratio of length to width is 5:3. If the perimeter is 96 cm, what is the breadth?"],
+    "options": [
+      { "text": "15 cm" },
+      { "text": "18 cm" },
+      { "text": "21 cm" },
+      { "text": "24 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["A rectangular garden has fencing of 64 m around it. An entrance gate of 6 m is also there. If the width of the garden is 14 m, find its length."],
+    "options": [
+      { "text": "16 m" },
+      { "text": "18 m" },
+      { "text": "20 m" },
+      { "text": "21 m" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": ["A rectangular park has a fence of 80 m and also a gate of 10 m. The total boundary of the park includes the fenced part plus the gate. If the width of the park is 20 m, what is its length?"],
+    "options": [
+      { "text": "20 m" },
+      { "text": "25 m" },
+      { "text": "30 m" },
+      { "text": "35 m" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Liam has six square tiles with a side length of 12 cm. She arranges them edge-to-edge to form one connected shape so that the perimeter is as large as possible. What is the maximum perimeter?<br>______ cm"],
+    "input": [""],
+    "answer": ["168"]
+  },
+  {
+    "questionNo": 17,
+    "question": ["What is the smallest possible perimeter Harry can achieve by arranging 6 square tiles each of 1 ft side, edge-to-edge?<br>______ in"],
+    "input": [""],
+    "answer": ["120"]
+  },
+  {
+    "questionNo": 18,
+    "question": ["What is the smallest possible perimeter Ali can achieve by arranging 7 square tiles each of 1ft side, edge-to-edge?<br>______ in"],
+    "input": [""],
+    "answer": ["144"]
+  },
+  {
+    "questionNo": 19,
+    "question": ["The following figure is made of 4 identical triangles with a perimeter of 18 cm. A red color thread is to be glued on its edges. How much thread is required?<br>______ cm"],
+    "input": [""],
+    "answer": ["36"],
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 20,
+    "question": ["The following figure is made of 4 identical triangles with a perimeter of 16 cm. A red color thread is to be glued on its edges. How much thread is required?<br>______ cm"],
+    "input": [""],
+    "answer": ["40"],
+    "image": "./assests/images/question/15.png"
+  }
+]
+
+
+
+
+
+    }
+  ]
+}
